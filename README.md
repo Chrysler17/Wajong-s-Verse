@@ -53,4 +53,3 @@ Alamat untuk formulir kontak Resonance dapat diubah pada konstanta `CONTACT_EMAI
 - `styles.css` — tampilan dan tata letak.
 - `script.js` — semesta 3D, navigasi, serta konten di `PAGES`.
 - `photos/` dan `videos/` — tempat menyimpan media portofolio.
-

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WAJONG’S VERSE</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=DM+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="c" aria-label="Interactive 3D universe"></canvas>
+<div id="logo" class="hud hide">WAJONG’S VERSE</div>
+<div id="tools" class="hud hide">
+  <button id="bMap">Star map</button><button id="bTour">Guided tour</button><button id="bHome">Return to Core</button><button id="bSound" aria-pressed="false">Sound off</button>
+</div>
+<div id="hint" class="hud hide">Drag to rotate · Scroll to zoom · WASD to move · Click a world to explore</div>
+<div id="labels"></div>
+<section id="landing" aria-labelledby="lt">
+  <div class="top"><span>A personal cosmos portofolio</span><span>An interactive universe of me</span></div>
+  <div class="mid">
+    <p class="kick">A world that grows with me</p>
+    <h1 id="lt" class="serif">WAJONG’S<br>VERSE</h1>
+    <p class="tag serif">One person. Many worlds.</p>
+    <p class="desc">Every planet holds a different part of me: my passions, creativity, discoveries, experiences and dreams. This is my universe, and it is still growing.</p>
+    <div class="acts"><button id="goStart" class="pri">Explore the universe</button><button id="goSkip" class="link">Skip introduction</button></div>
+  </div>
+  <div class="bot"><span>Wajong, Putra Dif · Creator</span><span>7 worlds · 1 universe</span></div>
+</section>
+<div id="intro" aria-live="polite">
+  <div id="t1"><h1 class="serif">WAJONG’S VERSE</h1><p>A UNIVERSE OF MANY WORLDS</p></div>
+  <div id="t2"><h2>WELCOME, EXPLORER</h2><p class="big serif">One person. Many worlds.</p><p>Every planet holds a different part of me: passions, creativity, discoveries, experiences and dreams.</p><p>This is my universe, and it is still growing.</p><small>PUTRA DIF WAJONG · CREATOR</small></div>
+</div>
+<button id="skip" style="display:none">Skip intro</button>
+<aside id="panel" aria-live="polite"></aside>
+<div id="spot"></div>
+<div id="map" role="dialog" aria-label="Star map"><svg id="mapsvg" viewBox="-100 -100 200 200"></svg><div class="names" id="mapnames"></div><button id="mapClose">Close map</button></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
